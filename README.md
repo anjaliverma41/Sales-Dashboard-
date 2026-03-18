@@ -10,11 +10,17 @@ Data gathering & cleaning: Imported the Excel file and performed activities like
 Data Processing: Created an Age group column in order to categorize the Age column into Senior(>=50), Adult(>=30), and Teenager using IF() function. Created Month column using Text() function on Age Column
 
 Data Analysis using Pivot table:
+
 ⏳ Created a Pie chart to analyze the shopping behavior of Men and Women.
+
 ⏳ Created a Bar chart to show the Top 5 States with high sales.
+
 ⏳ Created a Pie Chart to understand the Return rate of the customer.
+
 ⏳ Created a Column Chart to know the Agewise purchasing pattern between men and women.
+
 ⏳ Created a Pie Chart to know the share of each Distribution channel.
+
 ⏳ Created a Combo chart to understand the month-wise sales
 
 
